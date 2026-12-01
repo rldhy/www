@@ -68,10 +68,9 @@ export default function AuthorLayout({ children, content }: Props) {
                   <Image
                     src="/static/images/buy-me-coffee.png"
                     alt="Buy Me A Coffee"
-                    width={163}
-                    height={45}
-                    className="transition-transform duration-100 hover:scale-110"
-                    style={{ width: '163px', height: 'auto' }}
+                    width={545}
+                    height={153}
+                    className="h-auto w-40 transition-transform duration-100 hover:scale-110"
                   />
                 </Link>
               </div>
