@@ -3988,12 +3988,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:26.6.11":
-  version: 26.6.11
-  resolution: "@types/node@npm:26.6.11"
+"@types/node@npm:26.6.12":
+  version: 26.6.12
+  resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: ~8.9.0
-  checksum: 9838a7dfa47e00398000c49521c5c886ff6792d73d17415143cd46d948033baa01dd9f8afefcb4e22b3dc4cee1fec8d5e4701cd25e046a5194e9dc29540ff14c
+  checksum: 8a60fb9ef2cc2eb47770f5529bfdf13287641417ef86f21162cf98bda8b98558684ac327522ec93647bab6545655587f994bae46b5c4c9359a84e42bf724586a
   languageName: node
   linkType: hard
 
@@ -6411,14 +6411,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint-config-prettier@npm:10.1.9":
-  version: 10.1.9
-  resolution: "eslint-config-prettier@npm:10.1.9"
+"eslint-config-prettier@npm:10.2.0":
+  version: 10.2.0
+  resolution: "eslint-config-prettier@npm:10.2.0"
   peerDependencies:
     eslint: ">=7.0.0"
   bin:
     eslint-config-prettier: bin/cli.js
-  checksum: 44b7dc82d4575e1375eabd8f2d3cda963ab65cff09492f7fc46a782f4a379729c2d98c3dfef0be68fddffd76e0e04b673cf96bf2ea3d749124fe74063cce7bb0
+  checksum: 78c99ef104b88095c6830db46df4a90105f0292421a1212812ca110bfeb885d47d81fe5ccfbf7ebd7e4cecc116fc5387710b0c2f2a51acbcf64ed353940e054e
   languageName: node
   linkType: hard
 
@@ -8557,9 +8557,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"kbar@npm:1.0.0":
-  version: 1.0.0
-  resolution: "kbar@npm:1.0.0"
+"kbar@npm:1.1.0":
+  version: 1.1.0
+  resolution: "kbar@npm:1.1.0"
   dependencies:
     "@radix-ui/react-portal": ^1.1.17
     "@tanstack/react-virtual": ^3.14.9
@@ -8569,7 +8569,7 @@ __metadata:
   peerDependencies:
     react: ^17.0.0 || ^18.0.0 || ^19.0.0
     react-dom: ^17.0.0 || ^18.0.0 || ^19.0.0
-  checksum: 4c1fd1ed114915a67b1099d31f5d5fe1d160ee0df2f5a02157c96368cbe78f970f9c44f4fac7780834016b24290de4c282a99aa59763a9e730e953cd184615bd
+  checksum: 73052d568a598648416170119946599fa6aff842020ac6d431bbcc8065595ddd12ba71b4619c62f88a6a47f0360d2504345c2a24bc5d14ef2182177f39651b40
   languageName: node
   linkType: hard
 
@@ -11259,9 +11259,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"resend@npm:6.42.0":
-  version: 6.42.0
-  resolution: "resend@npm:6.42.0"
+"resend@npm:6.43.2":
+  version: 6.43.2
+  resolution: "resend@npm:6.43.2"
   dependencies:
     postal-mime: 2.7.6
     standardwebhooks: 1.1.1
@@ -11270,7 +11270,7 @@ __metadata:
   peerDependenciesMeta:
     "@react-email/render":
       optional: true
-  checksum: 3568eddc97e1e555a84be7a6435bdbc5445a974cfc9d60d8b7e6797efae57ce9adb2075247b11eff990f4cd56ba0900717740ac9b75a2686f55cb6fe636f208a
+  checksum: d38039ff8d7c75e9504c04395b89aa93f7b4dfda2382290ee4aace86066efbb09d223155784a6a8e1ff72d29b2436653eccc42fb4b192b7146fb9f70466e2e74
   languageName: node
   linkType: hard
 
@@ -11366,7 +11366,7 @@ __metadata:
     "@tailwindcss/postcss": 4.3.5
     "@tailwindcss/typography": 0.5.20
     "@types/mdx": 2.0.14
-    "@types/node": 26.6.11
+    "@types/node": 26.6.12
     "@types/react": 19.3.3
     "@typescript-eslint/eslint-plugin": 8.75.0
     "@typescript-eslint/parser": 8.75.0
@@ -11374,12 +11374,12 @@ __metadata:
     esbuild: 0.28.2
     eslint: 10.16.0
     eslint-config-next: 16.5.1
-    eslint-config-prettier: 10.1.9
+    eslint-config-prettier: 10.2.0
     eslint-plugin-prettier: 5.5.7
     github-slugger: 2.0.0
     globals: 17.15.0
     image-size: 2.3.0
-    kbar: 1.0.0
+    kbar: 1.1.0
     lint-staged: 17.7.0
     next: 16.5.1
     next-themes: 0.4.6
@@ -11403,7 +11403,7 @@ __metadata:
     remark: 15.0.1
     remark-gfm: 4.0.1
     remark-math: 6.0.0
-    resend: 6.42.0
+    resend: 6.43.2
     tailwindcss: 4.3.5
     typescript: 7.0.2
     typescript-eslint: 8.75.0
