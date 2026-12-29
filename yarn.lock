@@ -10476,13 +10476,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"probe-image-size@npm:7.5.0":
-  version: 7.5.0
-  resolution: "probe-image-size@npm:7.5.0"
+"probe-image-size@npm:7.6.0":
+  version: 7.6.0
+  resolution: "probe-image-size@npm:7.6.0"
   dependencies:
     lodash.merge: ^4.6.2
     needle: ^2.5.2
-  checksum: 2ff1242820d8935c8865f16738b6a4cb78b453f834924b010ef57cf5a0d7b5dd854ff75d513d4082a9298086e2d34bc2dd72e52d7698a14cb349455825070020
+  checksum: ce87babb311a41e8804bbd88a9c3becdcfac29a91fd9a1e7b1ae8a87ef9a2bdf3f1cf35d31984fab6fc5c724f41ab86b02a670322ed3a11e1cb1b7561533db67
   languageName: node
   linkType: hard
 
@@ -11389,7 +11389,7 @@ __metadata:
     postcss: 8.5.35
     prettier: 3.10.3
     prettier-plugin-tailwindcss: 0.8.1
-    probe-image-size: 7.5.0
+    probe-image-size: 7.6.0
     react: 19.3.1
     react-dom: 19.3.1
     react-pdf: 11.1.0
